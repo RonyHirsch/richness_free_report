@@ -1,8 +1,9 @@
 # More than Words
 
-This repository contains all the parsing and processing scripts used in the manuscript: "More than words: Can free reports adequately measure the richness of perception?". 
-This work describes a series of three experiments run in two batches (exploratory, replication), where participants were exposed to briefly-presented images, and then asked to provide five words describing their experience. 
+This repository contains all the parsing and processing scripts used in the manuscript: ["More than words: Can free reports adequately measure the richness of perception?" (Hirschhorn & Mudrik, 2024)](https://doi.org/10.1093/nc/niae035). 
+This work describes a series of three experiments run in two batches (exploratory, replication), where participants were exposed to briefly-presented images, and then asked to provide five words describing their experience, rating their confidence in each. 
 
+*2026 update*: The repository also contains the script for re-analyzing our data. 
 
 All experiments, parsing and processing codes were programmed by [Rony Hirschhorn](https://github.com/RonyHirsch).
 
